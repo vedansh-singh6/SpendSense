@@ -37,7 +37,7 @@ The application contains the following sections:
 ## How to Run the Project
 
 1. Download or clone this repository.
-2. Open the `SpendSense.xcodeproj` file in Xcode.
+2. Open the `expense/ContentView.swift` file in Xcode.
 3. Select an iOS Simulator.
 4. Click the Run button.
 5. Start adding and managing your expenses.
